@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="google-site-verification" content="BVOVvV78OHEME7iTskiHnupCdPquOfHEwIxTU24ubQc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+
+  <title>Script Blox Bold Text Generator | Roblox Text Tool</title>
+
+  <meta name="description" content="Convert normal text into bold Unicode styles for Roblox chats, bios, and usernames. Fast, free, and works on all devices.">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <meta name="googlebot" content="index, follow">
+
+  <link rel="canonical" href="https://scriptbolldtxts.vercel.app/">
+
+  <!-- Hreflang -->
+  <link rel="alternate" hreflang="en" href="https://scriptbolldtxts.vercel.app/">
+  <link rel="alternate" hreflang="x-default" href="https://scriptbolldtxts.vercel.app/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Script Blox Bold Text Generator">
+  <meta property="og:description" content="Generate bold Unicode text for Roblox instantly. Copy and use in chats, bios, and usernames.">
+  <meta property="og:url" content="https://scriptbolldtxts.vercel.app/">
+  <meta property="og:image" content="https://scriptbolldtxts.vercel.app/preview.png">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Script Blox Bold Text Generator">
+  <meta name="twitter:description" content="Create bold text for Roblox using Unicode. Fast and simple tool.">
+  <meta name="twitter:image" content="https://scriptbolldtxts.vercel.app/preview.png">
+
+  <!-- Performance -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="dns-prefetch" href="//fonts.googleapis.com">
+
+  <meta name="theme-color" content="#1a73e8">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+
+  <!-- Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "name": "Script Blox",
+        "url": "https://scriptbolldtxts.vercel.app/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://scriptbolldtxts.vercel.app/logo.png"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://scriptbolldtxts.vercel.app/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Bold Text Generator",
+            "item": "https://scriptbolldtxts.vercel.app/"
+          }
+        ]
+      },
+      {
+        "@type": "Article",
+        "headline": "Script Blox Bold Text Generator",
+        "description": "Convert normal text into bold Unicode styles for Roblox chats, bios, and usernames.",
+        "image": "https://scriptbolldtxts.vercel.app/preview.png",
+        "author": {
+          "@type": "Organization",
+          "name": "Script Blox"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Script Blox",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://scriptbolldtxts.vercel.app/logo.png"
+          }
+        },
+        "mainEntityOfPage": "https://scriptbolldtxts.vercel.app/",
+        "datePublished": "2026-03-17T00:00:00+00:00",
+        "dateModified": "2026-03-17T00:00:00+00:00"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is Script Blox Bold Text Generator used for?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It converts normal text into bold Unicode text that can be used in Roblox chats, bios, and usernames."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is bold text safe in Roblox?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, bold text uses Unicode characters and does not modify the game, so it is safe."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does it work on mobile devices?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, the tool works on Android, iPhone, and desktop browsers without installation."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "WebApplication",
+        "name": "Script Blox Bold Text Generator",
+        "url": "https://scriptbolldtxts.vercel.app/",
+        "applicationCategory": "Utility",
+        "operatingSystem": "All",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      }
+    ]
+  }
+  </script>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; line-height: 1.6; color: #333; background: #fafafa; }
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+    header { background: #fff; border-bottom: 1px solid #e0e0e0; padding: 15px 0; position: sticky; top: 0; z-index: 100; }
+    .header-content { display: flex; justify-content: space-between; align-items: center; }
+    .logo { font-weight: 700; font-size: 20px; color: #1a73e8; }
+    
+    .hero { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 80px 20px; margin: 40px 0; }
+    .hero-wrapper { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; max-width: 1200px; margin: 0 auto; }
+    .hero-left h1 { font-size: 48px; margin-bottom: 20px; font-weight: 700; }
+    .hero-left p { font-size: 18px; margin-bottom: 30px; opacity: 0.95; line-height: 1.5; }
+    .hero-left .btn-primary { display: inline-block; background: white; color: #667eea; padding: 14px 32px; border-radius: 6px; font-weight: 600; text-decoration: none; border: none; cursor: pointer; font-size: 16px; transition: all 0.3s; }
+    .hero-left .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(0,0,0,0.2); }
+    
+    .tool-section { background: white; padding: 40px; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+    .tool-section h2 { margin-bottom: 30px; font-size: 24px; color: #1a73e8; }
+    
+    .form-group { margin-bottom: 20px; }
+    .form-group label { display: block; margin-bottom: 8px; font-weight: 600; color: #333; }
+    .form-group input, .form-group textarea { width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 6px; font-family: inherit; font-size: 14px; }
+    .form-group input:focus, .form-group textarea:focus { outline: none; border-color: #667eea; box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1); }
+    .form-group textarea { resize: vertical; min-height: 120px; font-family: "Courier New", monospace; }
+    
+    .button-group { display: flex; gap: 12px; margin-top: 20px; }
+    .btn { padding: 12px 24px; border: none; border-radius: 6px; font-weight: 600; cursor: pointer; font-size: 14px; transition: all 0.3s; }
+    .btn-generate { background: #1a73e8; color: white; }
+    .btn-generate:hover { background: #1557b0; transform: translateY(-2px); }
+    .btn-copy { background: #34a853; color: white; }
+    .btn-copy:hover { background: #188038; transform: translateY(-2px); }
+    .btn-copy:disabled { background: #ccc; cursor: not-allowed; transform: none; }
+    
+    .message { margin-top: 12px; padding: 12px; border-radius: 6px; font-size: 14px; display: none; }
+    .message.success { background: #d4edda; color: #155724; border: 1px solid #c3e6cb; display: block; }
+    .message.error { background: #f8d7da; color: #721c24; border: 1px solid #f5c6cb; display: block; }
+    
+    .article-section { background: white; padding: 60px 40px; margin: 40px 0; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+    .article-section h2 { font-size: 32px; margin: 40px 0 20px 0; color: #1a73e8; }
+    .article-section h3 { font-size: 24px; margin: 30px 0 15px 0; color: #333; }
+    .article-section p { margin-bottom: 16px; line-height: 1.8; }
+    .article-section ul, .article-section ol { margin: 20px 0 20px 40px; }
+    .article-section li { margin-bottom: 10px; line-height: 1.6; }
+    
+    .comparison-table { width: 100%; margin: 30px 0; border-collapse: collapse; }
+    .comparison-table th, .comparison-table td { padding: 15px; text-align: left; border-bottom: 1px solid #ddd; }
+    .comparison-table th { background: #f5f5f5; font-weight: 600; color: #333; }
+    .comparison-table tr:hover { background: #fafafa; }
+    
+    .faq-section { margin-top: 40px; }
+    .faq-item { margin-bottom: 20px; border-bottom: 1px solid #e0e0e0; padding-bottom: 20px; }
+    .faq-item:last-child { border-bottom: none; }
+    .faq-question { font-weight: 600; color: #1a73e8; margin-bottom: 10px; font-size: 16px; }
+    .faq-answer { color: #555; line-height: 1.8; }
+    
+    footer { background: #333; color: white; padding: 40px 20px; text-align: center; margin-top: 60px; }
+    footer p { margin-bottom: 10px; }
+    
+    @media (max-width: 768px) {
+      .hero-wrapper { grid-template-columns: 1fr; gap: 30px; }
+      .hero-left h1 { font-size: 36px; }
+      .hero-left p { font-size: 16px; }
+      .tool-section { padding: 25px; }
+      .article-section { padding: 30px 20px; }
+      .article-section h2 { font-size: 24px; }
+      .article-section h3 { font-size: 18px; }
+      .button-group { flex-direction: column; }
+      .btn { width: 100%; }
+      .comparison-table th, .comparison-table td { padding: 10px; font-size: 14px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <div class="header-content">
+      <div class="logo">Script Blox</div>
+      <nav style="display: flex; gap: 30px;">
+        <a href="#tool" style="text-decoration: none; color: #1a73e8; font-weight: 500;">Tool</a>
+        <a href="#article" style="text-decoration: none; color: #1a73e8; font-weight: 500;">Guide</a>
+        <a href="#faq" style="text-decoration: none; color: #1a73e8; font-weight: 500;">FAQ</a>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-wrapper">
+    <div class="hero-left">
+      <h1>Bold Text Generator for Roblox</h1>
+      <p>Convert normal text into bold Unicode styles instantly. Make your Roblox chats, bios, and usernames stand out without any risk of suspension.</p>
+      <button class="btn-primary" onclick="document.getElementById('tool').scrollIntoView({ behavior: 'smooth' });">Try Tool Now</button>
+    </div>
+    <div class="hero-right">
+      <div class="tool-section" id="tool">
+        <h2>Text Generator</h2>
+        <form id="embedForm" onsubmit="generateEmbed(event)">
+          <div class="form-group">
+            <label for="inputText">Enter your text:</label>
+            <input type="text" id="inputText" placeholder="Enter text to convert..." required>
+          </div>
+          <div class="button-group">
+            <button type="submit" class="btn btn-generate">Generate Bold Text</button>
+          </div>
+        </form>
+        
+        <div class="form-group" style="margin-top: 25px;">
+          <label for="outputText">Bold Text Output:</label>
+          <textarea id="outputText" readonly placeholder="Your bold text will appear here..."></textarea>
+        </div>
+        
+        <div class="button-group">
+          <button class="btn btn-copy" id="copyBtn" onclick="copyToClipboard()" disabled>Copy to Clipboard</button>
+        </div>
+        
+        <div id="message" class="message"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="container">
+  <section class="article-section" id="article">
+    <h2>Script Blox Bold Text Generator: Complete Guide</h2>
+    <p>You want your Roblox profile, chat, or game text to stand out. You also want tools that save time while playing. That is where Script Blox tools come in, including the Bold Text Generator and Blox Fruits scripts.</p>
+    <p><a href="https://scriptbloxfruit.com.br/" target="_blank">scripts blox fruits</a> Bold Text Generator is a tool that converts normal text into bold Unicode styles. It helps you create styled text that you can copy and use in Roblox chats, bios, and usernames. At the same time, Script Blox Blox Fruits scripts help automate farming, leveling, and missions in the game.</p>
+
+    <h3>What is Script Blox Bold Text Generator and how does it work?</h3>
+    <p>Script Blox Bold Text Generator is a simple tool that converts plain text into bold styled Unicode text. It works by mapping standard letters to Unicode characters that look bold.</p>
+    <p>When you type text into the tool, it instantly changes each letter into a bold version. Then you copy the result and paste it into Roblox or other platforms.</p>
+    <p>This tool does not change font settings inside Roblox. Instead, it uses Unicode characters that already exist. Because of that, the text appears bold even if the platform does not support font styling.</p>
+    <p>For example, normal text like:</p>
+    <p style="font-style: italic; margin: 15px 0; padding: 15px; background: #f5f5f5; border-left: 4px solid #1a73e8;">hello player</p>
+    <p>Becomes:</p>
+    <p style="font-style: italic; margin: 15px 0; padding: 15px; background: #f5f5f5; border-left: 4px solid #1a73e8;">𝐡𝐞𝐥𝐥𝐨 𝐩𝐥𝐚𝐲𝐞𝐫</p>
+    <p>This method works across many apps because Unicode is widely supported.</p>
+
+    <h3>Why do players use bold text in Roblox?</h3>
+    <p>Players use bold text to make their content more visible. It helps names, chat messages, and group titles stand out.</p>
+    <p>For example:</p>
+    <ul>
+      <li>Usernames, such as coolgamer123</li>
+      <li>Group names, such as pro squad</li>
+      <li>Chat messages, such as join my team</li>
+    </ul>
+    <p>When converted into bold:</p>
+    <ul>
+      <li>𝐜𝐨𝐨𝐥𝐠𝐚𝐦𝐞𝐫123</li>
+      <li>𝐩𝐫𝐨 𝐬𝐪𝐮𝐚𝐝</li>
+      <li>𝐣𝐨𝐢𝐧 𝐦𝐲 𝐭𝐞𝐚𝐦</li>
+    </ul>
+    <p>As a result, text becomes easier to notice in busy chats.</p>
+
+    <h3>What are the main features of the tool?</h3>
+    <p>The tool provides several basic features:</p>
+    <ul>
+      <li>Instant text conversion</li>
+      <li>Copy and paste support</li>
+      <li>Multiple bold styles, such as serif and sans-serif</li>
+      <li>Works on mobile and desktop</li>
+      <li>No login required</li>
+    </ul>
+    <p>Each feature focuses on speed and ease of use. So users can generate styled text in seconds.</p>
+
+    <h3>How does Script Blox help in Blox Fruits gameplay?</h3>
+    <p>Script Blox provides scripts that automate tasks in Blox Fruits. These scripts help players complete actions faster without repeating manual steps.</p>
+    <p>The main goal is to reduce time spent on grinding tasks.</p>
+
+    <h3>What tasks can Script Blox automate?</h3>
+    <p>Script Blox scripts can automate several gameplay actions:</p>
+    <ul>
+      <li>Auto farming enemies</li>
+      <li>Fast leveling</li>
+      <li>Auto quest completion</li>
+      <li>Auto boss fights</li>
+      <li>Auto item collection</li>
+    </ul>
+    <p>For example, instead of manually defeating enemies one by one, the script performs actions automatically. As a result, players gain experience points faster.</p>
+
+    <h3>How does auto farming work?</h3>
+    <p>Auto farming works by running predefined actions inside the game. The script detects enemies and performs attacks without user input.</p>
+    <p>Steps include:</p>
+    <ol>
+      <li>Locate target enemies</li>
+      <li>Move character to the target</li>
+      <li>Attack repeatedly</li>
+      <li>Collect rewards</li>
+    </ol>
+    <p>Because this process runs continuously, leveling speed increases.</p>
+
+    <h3>Does it complete missions quickly?</h3>
+    <p>Yes, scripts can complete missions in minutes. They handle movement, combat, and reward collection.</p>
+    <p>For example:</p>
+    <ol>
+      <li>Accept quest</li>
+      <li>Move to location</li>
+      <li>Defeat required enemies</li>
+      <li>Return for reward</li>
+    </ol>
+    <p>This reduces manual effort and saves time.</p>
+
+    <h3>Is Script Blox safe to use for Roblox players?</h3>
+    <p>Script Blox tools have different levels of risk depending on how they are used. The Bold Text Generator is safe because it only converts text.</p>
+    <p>However, scripts used in games may carry risks.</p>
+
+    <h3>Is the Bold Text Generator safe?</h3>
+    <p>Yes, the Bold Text Generator is safe. It does not connect to your account or modify game files.</p>
+    <p>It only:</p>
+    <ul>
+      <li>Takes your input text</li>
+      <li>Converts it to Unicode</li>
+      <li>Returns styled output</li>
+    </ul>
+    <p>So there is no security concern when using this tool.</p>
+
+    <h3>Are Blox Fruits scripts safe?</h3>
+    <p><a href="https://scriptboldtxt.pages.dev/" target="_blank">Blox Fruits scripts</a> may not always be safe. They often require external executors to run.</p>
+    <p>Risks include:</p>
+    <ul>
+      <li>Account suspension</li>
+      <li>Game restrictions</li>
+      <li>Security issues from unknown sources</li>
+    </ul>
+    <p>Therefore, users should be careful before using scripts.</p>
+
+    <h3>What precautions should users take?</h3>
+    <p>Users should follow basic safety steps:</p>
+    <ul>
+      <li>Avoid sharing account details</li>
+      <li>Use trusted sources only</li>
+      <li>Do not download unknown files</li>
+      <li>Test tools on secondary accounts</li>
+    </ul>
+    <p>These steps help reduce risks.</p>
+
+    <h3>How do you use Script Blox Bold Text Generator step by step?</h3>
+    <p>Using the tool is simple and takes less than 1 minute.</p>
+
+    <h4 style="font-size: 18px; margin: 20px 0 15px 0; color: #333;">Step-by-step process</h4>
+    <p>Follow these steps:</p>
+    <ol>
+      <li>Open the Script Blox Bold Text Generator</li>
+      <li>Type your text in the input box</li>
+      <li>Wait for automatic conversion</li>
+      <li>Copy the bold text</li>
+      <li>Paste it into Roblox</li>
+    </ol>
+    <p>That is all. No setup is needed.</p>
+
+    <h3>Where can you use the generated text?</h3>
+    <p>You can use bold text in several places:</p>
+    <ul>
+      <li>Roblox chat</li>
+      <li>Profile bio</li>
+      <li>Game descriptions</li>
+      <li>Group titles</li>
+    </ul>
+    <p>For example:</p>
+    <ul>
+      <li>Chat: 𝐥𝐞𝐭'𝐬 𝐩𝐥𝐚𝐲</li>
+      <li>Bio: 𝐩𝐫𝐨 𝐠𝐚𝐦𝐞𝐫</li>
+      <li>Group: 𝐞𝐥𝐢𝐭𝐞 𝐭𝐞𝐚𝐦</li>
+    </ul>
+
+    <h3>Does it work on all devices?</h3>
+    <p>Yes, the tool works on:</p>
+    <ul>
+      <li>Android phones</li>
+      <li>iPhones</li>
+      <li>Windows PCs</li>
+      <li>Mac devices</li>
+    </ul>
+    <p>Since it runs in a browser, no installation is required.</p>
+
+    <h3>What are the benefits of using Script Blox tools?</h3>
+    <p>Script Blox tools provide both visual and gameplay benefits.</p>
+
+    <h4 style="font-size: 18px; margin: 20px 0 15px 0; color: #333;">Benefits of Bold Text Generator</h4>
+    <ul>
+      <li>Makes text stand out</li>
+      <li>Easy to use</li>
+      <li>Works instantly</li>
+      <li>No account required</li>
+    </ul>
+    <p>These benefits help improve visibility in chats and profiles.</p>
+
+    <h4 style="font-size: 18px; margin: 20px 0 15px 0; color: #333;">Benefits of Blox Fruits scripts</h4>
+    <ul>
+      <li>Faster leveling</li>
+      <li>Less manual effort</li>
+      <li>Quick mission completion</li>
+      <li>Continuous farming</li>
+    </ul>
+    <p>As a result, players can progress faster in the game.</p>
+
+    <h3>Quick comparison table</h3>
+    <table class="comparison-table">
+      <thead>
+        <tr>
+          <th>Feature</th>
+          <th>Bold Text Generator</th>
+          <th>Blox Fruits Scripts</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Purpose</td>
+          <td>Text styling</td>
+          <td>Gameplay automation</td>
+        </tr>
+        <tr>
+          <td>Risk level</td>
+          <td>Low</td>
+          <td>Medium to High</td>
+        </tr>
+        <tr>
+          <td>Setup required</td>
+          <td>No</td>
+          <td>Yes</td>
+        </tr>
+        <tr>
+          <td>Time saving</td>
+          <td>Low</td>
+          <td>High</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>This table helps you understand the difference clearly.</p>
+
+    <div class="faq-section" id="faq">
+      <h2>FAQ Section</h2>
+      
+      <div class="faq-item">
+        <div class="faq-question">What is Script Blox Bold Text Generator used for?</div>
+        <div class="faq-answer">Script Blox Bold Text Generator is used to convert normal text into bold Unicode text. You can copy and paste the styled text into Roblox chats, profiles, and usernames. It helps make your text more visible without changing platform settings. The tool works instantly and does not require login or installation. Because it uses Unicode characters, the output works across many apps and devices.</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">Can I use bold text in Roblox without getting banned?</div>
+        <div class="faq-answer">Yes, using bold text is safe because it only involves Unicode characters. Roblox does not restrict styled text created through Unicode. You are not modifying the game or using external scripts when using the text generator. Therefore, there is no risk of account suspension. However, you should avoid using harmful or restricted words, as moderation rules still apply.</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">Do Script Blox scripts work on all Roblox games?</div>
+        <div class="faq-answer">No, Script Blox scripts are usually designed for specific games like Blox Fruits. Each game has different mechanics, so scripts must match those systems. A script for Blox Fruits may not work in other games. Also, updates in the game can break scripts. Therefore, compatibility depends on the script and the game version.</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">Is there any cost to use Script Blox tools?</div>
+        <div class="faq-answer">Most Script Blox tools are free to use. The Bold Text Generator does not require payment. Some advanced scripts or executors may have costs depending on the provider. However, many basic features remain free. Always check the source before downloading or using any paid tool to avoid scams or unsafe files.</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">Why is my bold text not showing correctly?</div>
+        <div class="faq-answer">Bold text may not display properly if the platform does not support certain Unicode characters. Some older devices or apps may show boxes instead of styled text. Also, certain fonts may not render bold Unicode correctly. To fix this, try using a different style from the generator or switch to another device or browser for better compatibility.</div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<footer>
+  <p>&copy; 2026 Script Blox. All rights reserved.</p>
+  <p>This tool is designed for legitimate creative use in Roblox and other platforms.</p>
+</footer>
+
+<script>
+  const boldMap = {
+    'a': '𝐚', 'b': '𝐛', 'c': '𝐜', 'd': '𝐝', 'e': '𝐞', 'f': '𝐟', 'g': '𝐠', 'h': '𝐡',
+    'i': '𝐢', 'j': '𝐣', 'k': '𝐤', 'l': '𝐥', 'm': '𝐦', 'n': '𝐧', 'o': '𝐨', 'p': '𝐩',
+    'q': '𝐪', 'r': '𝐫', 's': '𝐬', 't': '𝐭', 'u': '𝐮', 'v': '𝐯', 'w': '𝐰', 'x': '𝐱',
+    'y': '𝐲', 'z': '𝐳',
+    'A': '𝐀', 'B': '𝐁', 'C': '𝐂', 'D': '𝐃', 'E': '𝐄', 'F': '𝐅', 'G': '𝐆', 'H': '𝐇',
+    'I': '𝐈', 'J': '𝐉', 'K': '𝐊', 'L': '𝐋', 'M': '𝐌', 'N': '𝐍', 'O': '𝐎', 'P': '𝐏',
+    'Q': '𝐐', 'R': '𝐑', 'S': '𝐒', 'T': '𝐓', 'U': '𝐔', 'V': '𝐕', 'W': '𝐖', 'X': '𝐗',
+    'Y': '𝐘', 'Z': '𝐙',
+    '0': '𝟎', '1': '𝟏', '2': '𝟐', '3': '𝟑', '4': '𝟒', '5': '𝟓', '6': '𝟔', '7': '𝟕',
+    '8': '𝟖', '9': '𝟗', ' ': ' '
+  };
+
+  function generateEmbed(e) {
+    e.preventDefault();
+    const inputText = document.getElementById('inputText').value.trim();
+    const outputText = document.getElementById('outputText');
+    const messageEl = document.getElementById('message');
+
+    if (!inputText) {
+      showMessage('Please enter some text', 'error');
+      return;
+    }
+
+    let result = '';
+    for (let char of inputText) {
+      result += boldMap[char] || char;
+    }
+
+    outputText.value = result;
+    document.getElementById('copyBtn').disabled = false;
+    showMessage('Bold text generated successfully!', 'success');
+  }
+
+  function copyToClipboard() {
+    const outputText = document.getElementById('outputText');
+    const messageEl = document.getElementById('message');
+
+    if (!outputText.value) {
+      showMessage('Nothing to copy', 'error');
+      return;
+    }
+
+    outputText.select();
+    document.execCommand('copy');
+    showMessage('Copied to clipboard!', 'success');
+  }
+
+  function showMessage(text, type) {
+    const messageEl = document.getElementById('message');
+    messageEl.textContent = text;
+    messageEl.className = 'message ' + type;
+    setTimeout(() => {
+      messageEl.className = 'message';
+    }, 3000);
+  }
+</script>
+
+</body>
+</html>
